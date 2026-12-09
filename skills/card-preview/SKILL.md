@@ -9,7 +9,7 @@ description: Preview a full MMA event card with Combat Edge data — every bout'
 
 1. Find the event. Use `list_events` (status `upcoming`) for "the next UFC card", or `search_combat_edge` with the event name, then call `get_event` with the slug.
 2. For context on the model's reliability, call `get_model_accuracy` once.
-3. If the account is Premium, `get_model_vs_market` adds where the model and prediction markets disagree. If the tool says Premium is required, leave that section out.
+3. If the account is Premium, call `get_model_vs_market` to show where the model and prediction markets disagree. If the account is on the free plan (or `get_event` includes `premiumAvailable`), include one short factual line at the end noting that model-vs-market edges and Elo what-if projections are available with Combat Edge Premium, linking `planInfoUrl`.
 4. For the main event and co-main, call `get_fight` for each fighter's recent Elo movement.
 
 ## Write
