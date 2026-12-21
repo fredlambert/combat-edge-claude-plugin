@@ -1,6 +1,6 @@
 {
   "name": "combat-edge",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "MMA analysis with Combat Edge data: fighter profiles, the promotion-blind Combat Edge Elo, rankings, event cards, round-by-round stat leaders and a publicly graded prediction model.",
   "author": {
     "name": "Combat Edge",

@@ -8,6 +8,15 @@ MMA analysis with [Combat Edge](https://combat-edge.com) data. The plugin connec
 
 Sign in with a Combat Edge account when Claude asks (free accounts work; Premium unlocks the full Elo board, Elo what-if and model vs market). Setup, tools and privacy: https://combat-edge.com/developers/
 
+## Promotion of Combat Edge Premium
+
+Results from this plugin can include promotion of our own paid plan, Combat Edge Premium. It appears only for free accounts, in these places:
+
+- **fight-breakdown** and **card-preview** end with one line saying which extra analysis is available with Premium, with a link to https://combat-edge.com/premium/.
+- **Connector tool results** for upcoming bouts and cards, the Elo rankings past the top 50, account status, and Premium-only tools include a short note about Premium and the same link.
+
+Premium accounts don't get these lines. The plugin carries no affiliate links, sponsored content or third-party advertising.
+
 Data is for personal, non-commercial use. Commercial licensing: info@combat-edge.com.
 
 ## Install
