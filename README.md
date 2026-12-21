@@ -1,6 +1,6 @@
 # Combat Edge plugin for Claude
 
-MMA analysis with [Combat Edge](https://combat-edge.com) data. The plugin connects Claude to the Combat Edge MCP server (`https://combat-edge.com/api/mcp`) and adds three skills:
+MMA analysis with [Combat Edge](https://combat-edge.com) data. The plugin connects Claude to the Combat Edge connector at https://combat-edge.com/api/mcp and adds three skills:
 
 - **fight-breakdown** — one bout: records, Elo, striking and grappling rates, model probability, Elo what-if (Premium).
 - **card-preview** — a full event card with the model's numbers and the fights that matter.
@@ -19,15 +19,6 @@ Premium accounts don't get these lines. The plugin carries no affiliate links, s
 
 Data is for personal, non-commercial use. Commercial licensing: info@combat-edge.com.
 
-## Install
+## License
 
-In Claude Code:
-
-```
-/plugin marketplace add fredlambert/combat-edge-claude-plugin
-/plugin install combat-edge@combat-edge
-```
-
-Or add only the connector: `claude mcp add --transport http combat-edge https://combat-edge.com/api/mcp`
-
-The license above covers the plugin files (skills and configuration). Combat Edge data accessed through the connector is licensed separately for personal, non-commercial use — see https://combat-edge.com/terms-of-service/.
+The MIT license covers the plugin files. Combat Edge data accessed through the connector is licensed separately for personal, non-commercial use — see https://combat-edge.com/terms-of-service/.
